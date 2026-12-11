@@ -47,7 +47,7 @@ A **star schema** with fact tables at the center and dimension tables around the
 - A dedicated **Date table** built with `CALENDAR`, marked as the date table, with month names sorted by month number.
 - All measures live in a separate `_Measures` table to keep the model organized.
 
-![Data model](screenshots/model_view.png)
+![Data model](model_view.png)
 
 ---
 
