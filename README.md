@@ -2,7 +2,7 @@
 
 An end-to-end Power BI project built on a MySQL sales database for a bike retailer: data cleaning in Power Query, a star-schema data model, DAX measures, an interactive dashboard, and row-level security. **Every measure was validated against SQL before it was trusted.**
 
-![Dashboard](screenshots/dashboard_2018.png)
+![Dashboard](dashboard_2018.png)
 
 ---
 
