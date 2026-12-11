@@ -95,7 +95,7 @@ Every card was checked against an independent SQL query on the source database.
 - **Single-select Year slicer** that drives every visual, including the YoY and prior-year KPIs
 - **Row-level security:** a `Northeast` role filters the `regions` dimension so a regional manager only sees Northeast data, tested with *View as role*
 
-![Row-level security](screenshots/rls_northeast.png)
+![Row-level security](rls_northeast.png)
 
 ---
 
